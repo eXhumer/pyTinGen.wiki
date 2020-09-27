@@ -8,7 +8,7 @@ Default Options
 * Unencrypted
 * Compressed with ZSTD compression algorithm
 
-## Generate encrypted index (requires SXOS license to use encrypted index)
+## Generate encrypted index
 `python TinGen.py [FOLDER_ID_TO_SCAN [FOLDER_ID_TO_SCAN ...]] --encrypt [--public-key PUBLIC_KEY_FILE_PATH]`
 
 Encrypts the index with AES-ECB-256, requires a RSA public key to encrypt the AES key generated. `--public-key` flag can be skipped if the encryption key is named `pub.key` in root level of the working folder
